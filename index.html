@@ -129,6 +129,15 @@
       font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
       letter-spacing: -0.01em;
     }
+    nav {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
     @media (max-width: 640px) {
       .intro {
         flex-direction: column;
@@ -143,14 +152,9 @@
         height: 112px;
         border-radius: 16px;
       }
-    }
-    nav {
-      margin-top: 32px;
-      padding-top: 24px;
-      border-top: 1px solid var(--line);
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+      nav {
+        justify-content: flex-start;
+      }
     }
     .link {
       display: inline-flex;
